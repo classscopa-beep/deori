@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Header & Navbar Styles */
+header {
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 50px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Search Bar Setup */
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #757575;
+    border-radius: 4px;
+    padding: 10px 15px;
+    width: 450px;
+    background-color: #fff;
+}
+
+.search-box i {
+    color: #757575;
+    margin-right: 10px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: 15px;
+    color: #333;
+    cursor: pointer;
+}
+
+.nav-links div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.nav-links div i {
+    font-size: 18px;
+}
+
+/* Sub Navbar Category list */
+.sub-nav {
+    border-top: 1px solid #f2f2f2;
+    padding: 12px 50px;
+}
+
+.sub-nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sub-nav ul li {
+    font-size: 15px;
+    color: #555;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.sub-nav ul li:hover {
+    color: #f43397; /* Meesho Pink on Hover */
+}
+
+/* Layout Container */
+.container {
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Hero Banner Layout */
+.hero-banner {
+    display: flex;
+    background-color: #fde8f2;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.banner-text {
+    flex: 1;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.banner-text h2 {
+    font-size: 40px;
+    color: #3f3d56;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.banner-text p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.download-btn {
+    background-color: #f43397;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: max-content;
+}
+
+.banner-img {
+    flex: 1;
+}
+
+.banner-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Product Section & Grid Layout */
+.products-section h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* Individual Product Cards */
+.product-card {
+    background-color: #white;
+    border: 1px solid #ebdada;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-title {
+    font-size: 14px;
+    color: #757575;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 8px;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.discount {
+    background-color: #f2fcf4;
+    color: #038d16;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.delivery {
+    font-size: 12px;
+    color: #757575;
+    background-color: #f2f2f2;
+    width: max-content;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Rating Badge Setup */
+.rating-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rating {
+    background-color: #038d16;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.reviews {
+    font-size: 12px;
+    color: #757575;
+}
